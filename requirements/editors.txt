@@ -1,0 +1,7 @@
+-r ml.txt
+transformers>=4.56,<5
+diffusers>=0.35,<0.40
+huggingface_hub
+safetensors
+peft>=0.14
+opencv-python-headless

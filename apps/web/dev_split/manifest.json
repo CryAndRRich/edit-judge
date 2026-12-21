@@ -1,0 +1,126 @@
+[
+ {
+  "id": "cats",
+  "file": "cats.jpg",
+  "instruction": "Xóa con mèo bên phải",
+  "url": "http://images.cocodataset.org/val2017/000000039769.jpg",
+  "source": "COCO val2017",
+  "author": null,
+  "page": "https://cocodataset.org",
+  "license": "Creative Commons (per-image license in the COCO annotations)",
+  "width": 640,
+  "height": 480,
+  "task": "remove",
+  "outputs": {
+   "objectclear": {
+    "score": 1.66
+   },
+   "osor": {
+    "score": 1.67
+   },
+   "rorem": {},
+   "lama": {},
+   "migan": {},
+   "realedit": {}
+  }
+ },
+ {
+  "id": "walrus",
+  "file": "walrus.jpg",
+  "instruction": "Add a red Santa hat on the walrus on the right",
+  "url": "https://picsum.photos/id/1084/1024/731.jpg",
+  "source": "Lorem Picsum (Unsplash)",
+  "author": "Jay Ruzesky",
+  "page": "https://unsplash.com/photos/h13Y8vyIXNU",
+  "license": "Unsplash License (https://unsplash.com/license)",
+  "width": 1024,
+  "height": 731,
+  "task": "add_replace",
+  "outputs": {
+   "realedit": {
+    "score": 0.9734
+   },
+   "sdxl-inpaint": {
+    "score": 0.9461
+   },
+   "erasedraw": {
+    "score": 0.8572
+   }
+  }
+ },
+ {
+  "id": "fjord",
+  "file": "fjord.jpg",
+  "instruction": "Đổi màu bầu trời thành màu cam như hoàng hôn",
+  "url": "https://picsum.photos/id/1015/1024/683.jpg",
+  "source": "Lorem Picsum (Unsplash)",
+  "author": "Alexey Topolyanskiy",
+  "page": "https://unsplash.com/photos/-oWyJoSqBRM",
+  "license": "Unsplash License (https://unsplash.com/license)",
+  "width": 1024,
+  "height": 683,
+  "task": "change_color",
+  "outputs": {
+   "magicbrush": {
+    "score": 1.0587
+   },
+   "realedit": {
+    "score": 0.9483
+   },
+   "sdxl-inpaint": {
+    "score": 0.7769
+   }
+  }
+ },
+ {
+  "id": "lioness",
+  "file": "lioness.jpg",
+  "instruction": "Làm ảnh sáng hơn và rõ nét hơn",
+  "url": "https://picsum.photos/id/1074/1024/683.jpg",
+  "source": "Lorem Picsum (Unsplash)",
+  "author": "Samuel Scrimshaw",
+  "page": "https://unsplash.com/photos/sseiVD2XsOk",
+  "license": "Unsplash License (https://unsplash.com/license)",
+  "width": 1024,
+  "height": 683,
+  "task": "enhance",
+  "outputs": {
+   "hvi-cidnet": {
+    "score": 1.3697
+   },
+   "vosr": {
+    "score": 1.3363
+   },
+   "instructir": {
+    "score": 1.2514
+   },
+   "realedit": {
+    "score": 1.2026
+   },
+   "realesrgan": {
+    "score": 0.8863
+   },
+   "magicbrush": {
+    "score": 0.6318
+   }
+  }
+ },
+ {
+  "id": "portrait",
+  "file": "portrait.jpg",
+  "task": "restore",
+  "instruction": "Phục hồi bức ảnh cũ này, xoá các vết xước và đốm",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Andreas_Martinus_Olesen.jpg/960px-Andreas_Martinus_Olesen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "Wikimedia Commons",
+  "author": "www.aagaardsbilleder.dk",
+  "page": "https://commons.wikimedia.org/wiki/File:Andreas_Martinus_Olesen.jpg",
+  "license": "Public domain",
+  "width": 556,
+  "height": 768,
+  "outputs": {
+   "gfpgan": {},
+   "codeformer": {},
+   "vosr": {}
+  }
+ }
+]

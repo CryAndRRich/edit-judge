@@ -1,0 +1,57 @@
+version = "all"
+
+[embed]
+backbones = ["clip-l14", "pickscore", "siglip", "hpsv2", "dinov2"]
+
+[train]
+text = "instruction"
+hidden = 64
+dropout = 0.3
+input_dropout = 0.1
+lr = 1e-4
+weight_decay = 0.05
+batch_size = 256
+epochs = 200
+patience = 8
+seeds = [0, 1, 2, 3, 4]
+
+[[runs]]
+name = "linear-sim-all"
+backbones = ["clip-l14", "pickscore", "siglip", "hpsv2", "dinov2"]
+inputs = ["sim"]
+head = "linear"
+loss = "soft"
+
+[[runs]]
+name = "linear-vec-siglip"
+backbones = ["siglip"]
+inputs = ["vec", "sim"]
+head = "linear"
+loss = "soft"
+weight_decay = 0.5
+
+[[runs]]
+name = "mlp-siglip"
+backbones = ["siglip"]
+loss = "soft"
+
+[[runs]]
+name = "mlp-siglip-bt"
+backbones = ["siglip"]
+loss = "bt"
+
+[[runs]]
+name = "mlp-siglip-request"
+backbones = ["siglip"]
+loss = "soft"
+text = "request"
+
+[[runs]]
+name = "mlp-all"
+backbones = ["clip-l14", "pickscore", "siglip", "hpsv2", "dinov2"]
+loss = "soft"
+
+[[runs]]
+name = "mlp-all-uncertainty"
+backbones = ["clip-l14", "pickscore", "siglip", "hpsv2", "dinov2"]
+loss = "uncertainty"

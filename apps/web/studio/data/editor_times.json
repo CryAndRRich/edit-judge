@@ -1,0 +1,31 @@
+{
+ "source": "apps/web/run.py --check on GPU server A (RTX PRO 5000 Blackwell 48 GB), 2026-11-28, one 640 x 480 photo; ../docs/live-demo.md, 'Measured on server A'",
+ "measured": {
+  "ben2": {"load_s": 4.0, "edit_s": 0.1},
+  "birefnet": {"load_s": 3.3, "edit_s": 0.1},
+  "codeformer": {"load_s": 4.1, "edit_s": 0.1},
+  "ddcolor": {"load_s": 6.6, "edit_s": 0.1},
+  "erasedraw": {"load_s": 5.1, "edit_s": 0.5},
+  "gfpgan": {"load_s": 4.4, "edit_s": 0.05},
+  "hvi-cidnet": {"load_s": 0.3, "edit_s": 0.2},
+  "instructir": {"load_s": 1.3, "edit_s": 0.1},
+  "lama": {"load_s": 1.6, "edit_s": 2.0},
+  "magicbrush": {"load_s": 3.9, "edit_s": 0.9},
+  "migan": {"load_s": 0.4, "edit_s": 1.7},
+  "objectclear": {"load_s": 13.3, "edit_s": 2.3},
+  "osor": {"load_s": 20.8, "edit_s": 0.3},
+  "plain-code": {"load_s": 0.0, "edit_s": 0.05},
+  "realedit": {"load_s": 5.2, "edit_s": 1.7},
+  "realesrgan": {"load_s": 0.5, "edit_s": 0.4},
+  "rorem": {"load_s": 20.2, "edit_s": 3.1},
+  "sdxl-inpaint": {"load_s": 5.9, "edit_s": 3.2},
+  "sdxl-outpaint": {"load_s": 5.3, "edit_s": 2.4},
+  "vosr": {"load_s": 29.0, "edit_s": 0.6}
+ },
+ "estimated_load_s": {
+  "instruct-pix2pix": 3.9,
+  "paint-by-inpaint": 3.9,
+  "flux2-klein-4b": 32.0
+ },
+ "estimated_note": "Not downloaded to the server. instruct-pix2pix and Paint-by-Inpaint are Stable Diffusion 1.5 pipelines like MagicBrush (its load); FLUX.2 klein 4B is about 16 GB (4B transformer and Qwen3-4B text encoder in bfloat16), at the 2 s per GB of the large measured editors. Their edit: the T4 benchmark's seconds times the median ratio of the measured editors."
+}

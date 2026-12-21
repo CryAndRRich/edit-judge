@@ -1,0 +1,42 @@
+# Data: real photos and community text, local only
+/data/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Ranking app files on an annotator's computer
+apps/ranking/chunks/
+apps/ranking/results/
+apps/ranking/.venv/
+
+# Notebook state and outputs
+.ipynb_checkpoints/
+out/
+
+# Python
+.venv/
+.venv-ml/
+__pycache__/
+*.pyc
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
+
+# Work folder: intermediate files and stage outputs
+work/
+
+# Tests, kept locally
+tests/
+
+# Kaggle credentials and run logs
+kaggle.json
+runs.jsonl
+
+# Web app uploads, outputs and caches
+apps/web/studio/uploads/
+apps/web/studio/outputs/
+apps/web/studio/.cache/

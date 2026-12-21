@@ -1,0 +1,13 @@
+[nsfw]
+models = ["nemo", "falconsai"]
+method = "mean"
+threshold = 0.7
+thresholds = {}
+weights = {}
+
+[watermark]
+models = ["convnext"]
+method = "majority"
+threshold = 0.7
+thresholds = {convnext = 0.7}
+weights = {}

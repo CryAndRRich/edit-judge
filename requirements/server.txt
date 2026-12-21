@@ -1,0 +1,20 @@
+-r web.txt
+transformers>=4.56,<5
+diffusers>=0.35,<0.40
+accelerate
+huggingface_hub
+safetensors
+sentencepiece
+protobuf
+peft>=0.14
+opencv-python-headless
+scipy
+scikit-image
+pyyaml
+tqdm
+timm
+kornia
+einops
+spandrel==0.4.2
+fairscale==0.4.13
+filterpy==1.4.5

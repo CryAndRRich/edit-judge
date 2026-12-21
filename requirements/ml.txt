@@ -1,0 +1,8 @@
+-r base.txt
+torch
+torchvision
+transformers>=4.56,<5
+sentencepiece
+onnxruntime
+open_clip_torch
+accelerate
